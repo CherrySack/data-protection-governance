@@ -21,3 +21,9 @@ PROJECTS = {
                 [field("purpose", "Processing purpose"), field("subjects", "Data subject groups"),
                  field("retention", "Retention period (months)", "integer", default=12), DATE, STATUS], "completion"),
 }
+
+# Additional workflow fields
+PROJECTS[59]["fields"].extend([
+    field('categories', 'Data categories', 'long', (), ''),
+    field('basis', 'Retention rationale', 'text', (), ''),
+])
